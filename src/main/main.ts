@@ -18,7 +18,7 @@ import { pathToFileURL } from "node:url";
 import { z } from "zod";
 import { format } from "date-fns";
 import axios from "axios";
-import { autoUpdater } from "electron-updater";
+import electronUpdater from "electron-updater";
 import { IPC_CHANNELS } from "../shared/ipc";
 import type { AppSettings, AppStatus, CaptureEvent, InitialState, ToastMessage } from "../shared/types";
 import { StoreService } from "./services/store-service";
@@ -26,6 +26,7 @@ import { WatcherService } from "./services/watcher-service";
 
 const isDev = !app.isPackaged;
 const REMOTE_SYNC_INTERVAL_MS = 20000;
+const { autoUpdater } = electronUpdater;
 
 let mainWindow: BrowserWindow | null = null;
 let tray: Tray | null = null;
