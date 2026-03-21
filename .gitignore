@@ -1,0 +1,14 @@
+node_modules
+dist
+release
+*.log
+coverage
+website-dist
+website/
+netlify/
+publish-only
+Manifest-Requester-Bot
+Manifest Manager.zip
+
+# Local Netlify folder
+.netlify

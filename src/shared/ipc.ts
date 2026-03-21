@@ -1,0 +1,23 @@
+export const IPC_CHANNELS = {
+  getInitialState: "app:getInitialState",
+  startWatching: "watcher:start",
+  stopWatching: "watcher:stop",
+  rescan: "watcher:rescan",
+  settingsUpdate: "settings:update",
+  setSaveFolder: "settings:setSaveFolder",
+  setWatchedFolder: "settings:setWatchedFolder",
+  pickFolder: "settings:pickFolder",
+  clearHistory: "history:clear",
+  exportLog: "history:export",
+  openSaveFolder: "shell:openSaveFolder",
+  revealInExplorer: "shell:revealItem",
+  copyToClipboard: "clipboard:copy",
+  websiteSync: "website:sync",
+  websiteRelease: "website:release",
+  websitePublishManifests: "website:publishManifests",
+  websiteReadCatalog: "website:readCatalog",
+  websiteRemoveGame: "website:removeGame",
+  eventsHistory: "events:history",
+  eventsStatus: "events:status",
+  eventsToast: "events:toast"
+} as const;
