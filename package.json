@@ -54,7 +54,7 @@
   },
   "dependencies": {
     "@netlify/blobs": "^10.7.2",
-    "axios": "^1.8.2",
+    "axios": "^1.15.0",
     "chokidar": "^4.0.3",
     "date-fns": "^4.1.0",
     "electron-updater": "^6.6.2",
@@ -69,12 +69,12 @@
     "@types/react": "^19.1.2",
     "@types/react-dom": "^19.1.2",
     "@vitejs/plugin-react": "^4.4.1",
-    "electron": "^35.0.1",
-    "electron-builder": "^25.1.8",
+    "electron": "^39.8.5",
+    "electron-builder": "^26.8.1",
     "electron-vite": "^3.1.0",
-    "netlify-cli": "^24.3.0",
+    "netlify-cli": "^24.11.1",
     "typescript": "^5.8.2",
-    "vite": "^6.2.2",
+    "vite": "^6.4.2",
     "vitest": "^3.0.9"
   }
 }
